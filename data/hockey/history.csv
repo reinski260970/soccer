@@ -4332,6 +4332,7 @@ icehl,2026/27,2026-11-27,Linz,Feldkirch,6,2,,icehl-api
 icehl,2026/27,2026-11-27,Pustertal,Villach,4,2,,icehl-api
 icehl,2026/27,2026-11-27,Salzbourg,Graz,1,4,,icehl-api
 icehl,2026/27,2026-11-27,Vienne,Ferencváros,3,9,,icehl-api
+icehl,2026/27,2026-11-28,Fehérvár,Innsbruck,5,6,,icehl-api
 liiga,2022/23,2022-09-13,Sport Vaasa,JYP Jyväskylä,3,1,,hockeyarchives
 liiga,2022/23,2022-09-13,Tappara Tampere,TPS Turku,3,1,,hockeyarchives
 liiga,2022/23,2022-09-14,HIFK Helsinki,HPK Hämeenlinna,4,1,,hockeyarchives
@@ -6482,6 +6483,13 @@ liiga,2026/27,2026-11-27,KalPa,JYP,0,3,,liiga-api
 liiga,2026/27,2026-11-27,KooKoo,HPK,1,4,,liiga-api
 liiga,2026/27,2026-11-27,Lukko,Jukurit,4,1,,liiga-api
 liiga,2026/27,2026-11-27,Tappara,K-Espoo,2,0,,liiga-api
+liiga,2026/27,2026-11-28,Ilves,HIFK,3,1,,liiga-api
+liiga,2026/27,2026-11-28,JYP,KalPa,2,4,,liiga-api
+liiga,2026/27,2026-11-28,Jukurit,Lukko,1,3,,liiga-api
+liiga,2026/27,2026-11-28,Pelicans,KooKoo,7,1,,liiga-api
+liiga,2026/27,2026-11-28,SaiPa,Jokerit,3,3,OT,liiga-api
+liiga,2026/27,2026-11-28,TPS,K-Espoo,4,4,OT,liiga-api
+liiga,2026/27,2026-11-28,Ässät,Kärpät,3,1,,liiga-api
 nhl,2022/23,2022-10-07,NSH,SJS,4,1,,nhl-api
 nhl,2022/23,2022-10-08,SJS,NSH,2,3,,nhl-api
 nhl,2022/23,2022-10-11,LAK,VGK,3,4,,nhl-api
@@ -12144,3 +12152,16 @@ nhl,2026/27,2026-11-27,SJS,VGK,4,1,,nhl-api
 nhl,2026/27,2026-11-27,STL,DAL,5,3,,nhl-api
 nhl,2026/27,2026-11-27,TBL,OTT,2,6,,nhl-api
 nhl,2026/27,2026-11-27,WSH,FLA,2,3,,nhl-api
+nhl,2026/27,2026-11-28,CAR,OTT,3,2,,nhl-api
+nhl,2026/27,2026-11-28,COL,SJS,6,3,,nhl-api
+nhl,2026/27,2026-11-28,DAL,UTA,7,4,,nhl-api
+nhl,2026/27,2026-11-28,DET,NSH,2,3,,nhl-api
+nhl,2026/27,2026-11-28,FLA,TBL,1,2,,nhl-api
+nhl,2026/27,2026-11-28,LAK,ANA,5,4,,nhl-api
+nhl,2026/27,2026-11-28,NJD,WPG,2,1,,nhl-api
+nhl,2026/27,2026-11-28,NYR,CGY,1,0,,nhl-api
+nhl,2026/27,2026-11-28,PHI,NYI,1,2,,nhl-api
+nhl,2026/27,2026-11-28,PIT,TOR,3,2,,nhl-api
+nhl,2026/27,2026-11-28,SEA,EDM,2,3,,nhl-api
+nhl,2026/27,2026-11-28,STL,WSH,1,4,,nhl-api
+nhl,2026/27,2026-11-28,VGK,MTL,6,2,,nhl-api
