@@ -3,7 +3,7 @@
   "baseline": "training-season 60-minute 1X2 class frequencies (Laplace-smoothed), NOT bookmaker odds",
   "release_eligible": false,
   "validation_status": "HISTORICAL_RESEARCH_AND_FORWARD_DIAGNOSTIC_ONLY",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "leagues": {
     "nhl": {
       "2024/25": {
@@ -95,14 +95,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 5248,
-        "test_n": 435,
-        "scored_n": 435,
+        "test_n": 447,
+        "scored_n": 447,
         "unseen_teams_n": 0,
-        "model_logloss": 0.916304,
-        "base_rate_logloss": 0.913812,
-        "logloss_gain_vs_base": -0.002492,
-        "model_brier_3way": 0.555348,
-        "base_rate_brier_3way": 0.569305,
+        "model_logloss": 0.921439,
+        "base_rate_logloss": 0.927435,
+        "logloss_gain_vs_base": 0.005996,
+        "model_brier_3way": 0.55774,
+        "base_rate_brier_3way": 0.575434,
         "baseline_probabilities_home_draw_away": [
           0.502,
           0.0712,
@@ -111,21 +111,21 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 255,
-            "mean_confidence": 0.4544,
-            "hit_rate": 0.4902
+            "n": 264,
+            "mean_confidence": 0.4546,
+            "hit_rate": 0.4811
           },
           {
             "bucket": 5,
-            "n": 152,
-            "mean_confidence": 0.5401,
-            "hit_rate": 0.5921
+            "n": 154,
+            "mean_confidence": 0.5402,
+            "hit_rate": 0.5974
           },
           {
             "bucket": 6,
-            "n": 27,
-            "mean_confidence": 0.6361,
-            "hit_rate": 0.7407
+            "n": 28,
+            "mean_confidence": 0.6348,
+            "hit_rate": 0.75
           },
           {
             "bucket": 7,
@@ -369,14 +369,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 1316,
-        "test_n": 171,
-        "scored_n": 146,
-        "unseen_teams_n": 25,
-        "model_logloss": 0.950085,
-        "base_rate_logloss": 1.031312,
-        "logloss_gain_vs_base": 0.081227,
-        "model_brier_3way": 0.560272,
-        "base_rate_brier_3way": 0.623543,
+        "test_n": 177,
+        "scored_n": 151,
+        "unseen_teams_n": 26,
+        "model_logloss": 0.955759,
+        "base_rate_logloss": 1.034401,
+        "logloss_gain_vs_base": 0.078642,
+        "model_brier_3way": 0.564555,
+        "base_rate_brier_3way": 0.625948,
         "baseline_probabilities_home_draw_away": [
           0.4678,
           0.1857,
@@ -385,21 +385,21 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 52,
-            "mean_confidence": 0.4588,
-            "hit_rate": 0.4615
+            "n": 53,
+            "mean_confidence": 0.4581,
+            "hit_rate": 0.4717
           },
           {
             "bucket": 5,
-            "n": 42,
-            "mean_confidence": 0.5496,
-            "hit_rate": 0.4762
+            "n": 44,
+            "mean_confidence": 0.5503,
+            "hit_rate": 0.5
           },
           {
             "bucket": 6,
-            "n": 34,
-            "mean_confidence": 0.6425,
-            "hit_rate": 0.7647
+            "n": 36,
+            "mean_confidence": 0.644,
+            "hit_rate": 0.7222
           },
           {
             "bucket": 7,
@@ -506,14 +506,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 1937,
-        "test_n": 221,
-        "scored_n": 221,
+        "test_n": 229,
+        "scored_n": 229,
         "unseen_teams_n": 0,
-        "model_logloss": 1.079474,
-        "base_rate_logloss": 1.055289,
-        "logloss_gain_vs_base": -0.024185,
-        "model_brier_3way": 0.656702,
-        "base_rate_brier_3way": 0.63867,
+        "model_logloss": 1.073329,
+        "base_rate_logloss": 1.052373,
+        "logloss_gain_vs_base": -0.020956,
+        "model_brier_3way": 0.652515,
+        "base_rate_brier_3way": 0.636655,
         "baseline_probabilities_home_draw_away": [
           0.4438,
           0.2314,
@@ -522,21 +522,21 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 107,
-            "mean_confidence": 0.4506,
-            "hit_rate": 0.3925
+            "n": 110,
+            "mean_confidence": 0.4508,
+            "hit_rate": 0.4
           },
           {
             "bucket": 5,
-            "n": 85,
+            "n": 89,
             "mean_confidence": 0.5421,
-            "hit_rate": 0.4706
+            "hit_rate": 0.4719
           },
           {
             "bucket": 6,
-            "n": 27,
-            "mean_confidence": 0.6388,
-            "hit_rate": 0.4074
+            "n": 28,
+            "mean_confidence": 0.6378,
+            "hit_rate": 0.4286
           },
           {
             "bucket": 7,
@@ -647,7 +647,7 @@
       }
     }
   },
-  "evaluated_at_date": "2026-12-01",
+  "evaluated_at_date": "2026-12-03",
   "market_logloss": null,
   "market_clv": null,
   "release_reason": "No paired contemporaneous bookmaker close and no untouched forward CLV cohort"
