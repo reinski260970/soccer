@@ -3,7 +3,7 @@
   "baseline": "training-season 60-minute 1X2 class frequencies (Laplace-smoothed), NOT bookmaker odds",
   "release_eligible": false,
   "validation_status": "HISTORICAL_RESEARCH_AND_FORWARD_DIAGNOSTIC_ONLY",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "leagues": {
     "nhl": {
       "2024/25": {
@@ -95,14 +95,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 5248,
-        "test_n": 481,
-        "scored_n": 481,
+        "test_n": 485,
+        "scored_n": 485,
         "unseen_teams_n": 0,
-        "model_logloss": 0.9109,
-        "base_rate_logloss": 0.91227,
-        "logloss_gain_vs_base": 0.00137,
-        "model_brier_3way": 0.551217,
-        "base_rate_brier_3way": 0.569049,
+        "model_logloss": 0.914473,
+        "base_rate_logloss": 0.919152,
+        "logloss_gain_vs_base": 0.004679,
+        "model_brier_3way": 0.553306,
+        "base_rate_brier_3way": 0.572118,
         "baseline_probabilities_home_draw_away": [
           0.502,
           0.0712,
@@ -111,15 +111,15 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 283,
-            "mean_confidence": 0.4549,
-            "hit_rate": 0.4806
+            "n": 284,
+            "mean_confidence": 0.455,
+            "hit_rate": 0.4789
           },
           {
             "bucket": 5,
-            "n": 167,
-            "mean_confidence": 0.5407,
-            "hit_rate": 0.6108
+            "n": 170,
+            "mean_confidence": 0.5409,
+            "hit_rate": 0.6059
           },
           {
             "bucket": 6,
@@ -647,7 +647,7 @@
       }
     }
   },
-  "evaluated_at_date": "2026-12-07",
+  "evaluated_at_date": "2026-12-08",
   "market_logloss": null,
   "market_clv": null,
   "release_reason": "No paired contemporaneous bookmaker close and no untouched forward CLV cohort"
