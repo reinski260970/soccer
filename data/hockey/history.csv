@@ -6400,7 +6400,7 @@ liiga,2026/27,2026-10-14,HIFK,TPS,3,3,SO,liiga-api
 liiga,2026/27,2026-10-14,JYP,Lukko,2,2,SO,liiga-api
 liiga,2026/27,2026-10-14,KalPa,Ässät,0,1,,liiga-api
 liiga,2026/27,2026-10-15,SaiPa,HPK,2,1,,liiga-api
-liiga,2026/27,2026-10-15,Sport,KooKoo,4,3,,liiga-api
+liiga,2026/27,2026-10-15,Sport,KooKoo,3,2,,liiga-api
 liiga,2026/27,2026-10-16,HPK,Ilves,3,1,,liiga-api
 liiga,2026/27,2026-10-16,JYP,Kärpät,4,4,OT,liiga-api
 liiga,2026/27,2026-10-16,Jokerit,Ässät,2,4,,liiga-api
@@ -6539,6 +6539,10 @@ liiga,2026/27,2026-12-05,Lukko,Kärpät,2,4,,liiga-api
 liiga,2026/27,2026-12-05,Pelicans,Jokerit,5,2,,liiga-api
 liiga,2026/27,2026-12-05,SaiPa,Jukurit,2,2,OT,liiga-api
 liiga,2026/27,2026-12-05,Ässät,KalPa,3,4,,liiga-api
+liiga,2026/27,2026-12-08,HIFK,Sport,3,0,,liiga-api
+liiga,2026/27,2026-12-08,JYP,TPS,3,5,,liiga-api
+liiga,2026/27,2026-12-08,SaiPa,K-Espoo,4,2,,liiga-api
+liiga,2026/27,2026-12-08,Tappara,Pelicans,3,2,,liiga-api
 nhl,2022/23,2022-10-07,NSH,SJS,4,1,,nhl-api
 nhl,2022/23,2022-10-08,SJS,NSH,2,3,,nhl-api
 nhl,2022/23,2022-10-11,LAK,VGK,3,4,,nhl-api
@@ -12272,3 +12276,13 @@ nhl,2026/27,2026-12-07,NYI,COL,1,1,,nhl-api
 nhl,2026/27,2026-12-07,NYR,NJD,2,9,,nhl-api
 nhl,2026/27,2026-12-07,TBL,CBJ,2,2,,nhl-api
 nhl,2026/27,2026-12-07,VAN,WSH,2,4,,nhl-api
+nhl,2026/27,2026-12-08,CAR,NYR,6,0,,nhl-api
+nhl,2026/27,2026-12-08,CGY,NSH,6,5,,nhl-api
+nhl,2026/27,2026-12-08,FLA,BOS,7,3,,nhl-api
+nhl,2026/27,2026-12-08,MIN,EDM,1,5,,nhl-api
+nhl,2026/27,2026-12-08,MTL,VGK,3,5,,nhl-api
+nhl,2026/27,2026-12-08,OTT,ANA,6,1,,nhl-api
+nhl,2026/27,2026-12-08,PIT,CHI,5,3,,nhl-api
+nhl,2026/27,2026-12-08,SJS,SEA,5,4,,nhl-api
+nhl,2026/27,2026-12-08,STL,COL,5,2,,nhl-api
+nhl,2026/27,2026-12-08,WPG,PHI,4,3,,nhl-api
