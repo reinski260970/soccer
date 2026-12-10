@@ -6543,6 +6543,12 @@ liiga,2026/27,2026-12-08,HIFK,Sport,3,0,,liiga-api
 liiga,2026/27,2026-12-08,JYP,TPS,3,5,,liiga-api
 liiga,2026/27,2026-12-08,SaiPa,K-Espoo,4,2,,liiga-api
 liiga,2026/27,2026-12-08,Tappara,Pelicans,3,2,,liiga-api
+liiga,2026/27,2026-12-09,Jokerit,Kärpät,3,3,OT,liiga-api
+liiga,2026/27,2026-12-09,Jukurit,HIFK,4,3,,liiga-api
+liiga,2026/27,2026-12-09,K-Espoo,HPK,0,3,,liiga-api
+liiga,2026/27,2026-12-09,KalPa,TPS,6,2,,liiga-api
+liiga,2026/27,2026-12-09,Pelicans,Ilves,0,2,,liiga-api
+liiga,2026/27,2026-12-09,Ässät,KooKoo,3,2,,liiga-api
 nhl,2022/23,2022-10-07,NSH,SJS,4,1,,nhl-api
 nhl,2022/23,2022-10-08,SJS,NSH,2,3,,nhl-api
 nhl,2022/23,2022-10-11,LAK,VGK,3,4,,nhl-api
@@ -12286,3 +12292,6 @@ nhl,2026/27,2026-12-08,PIT,CHI,5,3,,nhl-api
 nhl,2026/27,2026-12-08,SJS,SEA,5,4,,nhl-api
 nhl,2026/27,2026-12-08,STL,COL,5,2,,nhl-api
 nhl,2026/27,2026-12-08,WPG,PHI,4,3,,nhl-api
+nhl,2026/27,2026-12-09,DAL,TOR,3,0,,nhl-api
+nhl,2026/27,2026-12-09,LAK,SJS,6,3,,nhl-api
+nhl,2026/27,2026-12-09,NJD,DET,7,1,,nhl-api
