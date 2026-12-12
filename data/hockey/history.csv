@@ -4361,6 +4361,9 @@ icehl,2026/27,2026-12-06,Pustertal,Feldkirch,4,2,,icehl-api
 icehl,2026/27,2026-12-06,Vienne,Graz,2,3,,icehl-api
 icehl,2026/27,2026-12-06,Villach,Salzbourg,5,5,OT,icehl-api
 icehl,2026/27,2026-12-10,Salzbourg,Ljubljana,3,1,,icehl-api
+icehl,2026/27,2026-12-11,Pustertal,Klagenfurt,2,0,,icehl-api
+icehl,2026/27,2026-12-11,Vienne,Linz,3,2,,icehl-api
+icehl,2026/27,2026-12-12,Ljubljana,Feldkirch,4,3,,icehl-api
 liiga,2022/23,2022-09-13,Sport Vaasa,JYP Jyväskylä,3,1,,hockeyarchives
 liiga,2022/23,2022-09-13,Tappara Tampere,TPS Turku,3,1,,hockeyarchives
 liiga,2022/23,2022-09-14,HIFK Helsinki,HPK Hämeenlinna,4,1,,hockeyarchives
@@ -6401,7 +6404,7 @@ liiga,2026/27,2026-10-14,HIFK,TPS,3,3,SO,liiga-api
 liiga,2026/27,2026-10-14,JYP,Lukko,2,2,SO,liiga-api
 liiga,2026/27,2026-10-14,KalPa,Ässät,0,1,,liiga-api
 liiga,2026/27,2026-10-15,SaiPa,HPK,2,1,,liiga-api
-liiga,2026/27,2026-10-15,Sport,KooKoo,3,2,,liiga-api
+liiga,2026/27,2026-10-15,Sport,KooKoo,4,3,,liiga-api
 liiga,2026/27,2026-10-16,HPK,Ilves,3,1,,liiga-api
 liiga,2026/27,2026-10-16,JYP,Kärpät,4,4,OT,liiga-api
 liiga,2026/27,2026-10-16,Jokerit,Ässät,2,4,,liiga-api
@@ -6556,6 +6559,11 @@ liiga,2026/27,2026-12-11,Pelicans,HPK,1,4,,liiga-api
 liiga,2026/27,2026-12-11,SaiPa,KalPa,4,1,,liiga-api
 liiga,2026/27,2026-12-11,Sport,Jukurit,2,4,,liiga-api
 liiga,2026/27,2026-12-11,TPS,Tappara,1,5,,liiga-api
+liiga,2026/27,2026-12-12,HPK,JYP,1,1,OT,liiga-api
+liiga,2026/27,2026-12-12,K-Espoo,Lukko,3,3,SO,liiga-api
+liiga,2026/27,2026-12-12,KalPa,Jokerit,1,1,SO,liiga-api
+liiga,2026/27,2026-12-12,KooKoo,Ilves,4,4,OT,liiga-api
+liiga,2026/27,2026-12-12,Ässät,Tappara,3,5,,liiga-api
 nhl,2022/23,2022-10-07,NSH,SJS,4,1,,nhl-api
 nhl,2022/23,2022-10-08,SJS,NSH,2,3,,nhl-api
 nhl,2022/23,2022-10-11,LAK,VGK,3,4,,nhl-api
@@ -12313,3 +12321,9 @@ nhl,2026/27,2026-12-10,TBL,BOS,1,5,,nhl-api
 nhl,2026/27,2026-12-10,UTA,STL,3,1,,nhl-api
 nhl,2026/27,2026-12-10,VAN,NSH,1,5,,nhl-api
 nhl,2026/27,2026-12-10,WPG,CHI,5,2,,nhl-api
+nhl,2026/27,2026-12-11,CAR,NYI,3,2,,nhl-api
+nhl,2026/27,2026-12-11,DET,NYR,4,5,,nhl-api
+nhl,2026/27,2026-12-11,PHI,CGY,4,0,,nhl-api
+nhl,2026/27,2026-12-11,SJS,LAK,5,2,,nhl-api
+nhl,2026/27,2026-12-12,BOS,NJD,1,1,,nhl-api
+nhl,2026/27,2026-12-12,CBJ,MTL,1,2,,nhl-api
