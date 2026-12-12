@@ -3,7 +3,7 @@
   "baseline": "training-season 60-minute 1X2 class frequencies (Laplace-smoothed), NOT bookmaker odds",
   "release_eligible": false,
   "validation_status": "HISTORICAL_RESEARCH_AND_FORWARD_DIAGNOSTIC_ONLY",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "leagues": {
     "nhl": {
       "2024/25": {
@@ -95,14 +95,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 5248,
-        "test_n": 509,
-        "scored_n": 509,
+        "test_n": 513,
+        "scored_n": 513,
         "unseen_teams_n": 0,
-        "model_logloss": 0.909706,
-        "base_rate_logloss": 0.910859,
-        "logloss_gain_vs_base": 0.001153,
-        "model_brier_3way": 0.550381,
-        "base_rate_brier_3way": 0.568028,
+        "model_logloss": 0.909156,
+        "base_rate_logloss": 0.909446,
+        "logloss_gain_vs_base": 0.00029,
+        "model_brier_3way": 0.550066,
+        "base_rate_brier_3way": 0.567285,
         "baseline_probabilities_home_draw_away": [
           0.502,
           0.0712,
@@ -111,15 +111,15 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 298,
+            "n": 300,
             "mean_confidence": 0.4548,
-            "hit_rate": 0.4866
+            "hit_rate": 0.49
           },
           {
             "bucket": 5,
-            "n": 178,
-            "mean_confidence": 0.5413,
-            "hit_rate": 0.6067
+            "n": 180,
+            "mean_confidence": 0.5414,
+            "hit_rate": 0.6056
           },
           {
             "bucket": 6,
@@ -369,14 +369,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 1316,
-        "test_n": 192,
-        "scored_n": 164,
+        "test_n": 194,
+        "scored_n": 166,
         "unseen_teams_n": 28,
-        "model_logloss": 0.934573,
-        "base_rate_logloss": 1.025584,
-        "logloss_gain_vs_base": 0.09101,
-        "model_brier_3way": 0.549587,
-        "base_rate_brier_3way": 0.620391,
+        "model_logloss": 0.935306,
+        "base_rate_logloss": 1.022381,
+        "logloss_gain_vs_base": 0.087076,
+        "model_brier_3way": 0.550617,
+        "base_rate_brier_3way": 0.618191,
         "baseline_probabilities_home_draw_away": [
           0.4678,
           0.1857,
@@ -385,9 +385,9 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 54,
-            "mean_confidence": 0.4587,
-            "hit_rate": 0.463
+            "n": 56,
+            "mean_confidence": 0.4586,
+            "hit_rate": 0.4464
           },
           {
             "bucket": 5,
@@ -506,14 +506,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 1937,
-        "test_n": 252,
-        "scored_n": 252,
+        "test_n": 258,
+        "scored_n": 258,
         "unseen_teams_n": 0,
-        "model_logloss": 1.069299,
-        "base_rate_logloss": 1.049478,
-        "logloss_gain_vs_base": -0.019822,
-        "model_brier_3way": 0.649827,
-        "base_rate_brier_3way": 0.634652,
+        "model_logloss": 1.069369,
+        "base_rate_logloss": 1.05133,
+        "logloss_gain_vs_base": -0.01804,
+        "model_brier_3way": 0.649945,
+        "base_rate_brier_3way": 0.636123,
         "baseline_probabilities_home_draw_away": [
           0.4438,
           0.2314,
@@ -522,15 +522,15 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 120,
-            "mean_confidence": 0.451,
-            "hit_rate": 0.3917
+            "n": 123,
+            "mean_confidence": 0.4511,
+            "hit_rate": 0.3902
           },
           {
             "bucket": 5,
-            "n": 98,
+            "n": 101,
             "mean_confidence": 0.543,
-            "hit_rate": 0.4592
+            "hit_rate": 0.4554
           },
           {
             "bucket": 6,
@@ -647,7 +647,7 @@
       }
     }
   },
-  "evaluated_at_date": "2026-12-11",
+  "evaluated_at_date": "2026-12-12",
   "market_logloss": null,
   "market_clv": null,
   "release_reason": "No paired contemporaneous bookmaker close and no untouched forward CLV cohort"
