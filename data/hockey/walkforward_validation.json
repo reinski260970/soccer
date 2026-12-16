@@ -95,14 +95,14 @@
       "2026/27": {
         "status": "EVALUATED_RESEARCH",
         "train_n": 5248,
-        "test_n": 535,
-        "scored_n": 535,
+        "test_n": 546,
+        "scored_n": 546,
         "unseen_teams_n": 0,
-        "model_logloss": 0.913665,
-        "base_rate_logloss": 0.914676,
-        "logloss_gain_vs_base": 0.001011,
-        "model_brier_3way": 0.553126,
-        "base_rate_brier_3way": 0.569779,
+        "model_logloss": 0.914418,
+        "base_rate_logloss": 0.915195,
+        "logloss_gain_vs_base": 0.000777,
+        "model_brier_3way": 0.553708,
+        "base_rate_brier_3way": 0.570023,
         "baseline_probabilities_home_draw_away": [
           0.502,
           0.0712,
@@ -111,15 +111,15 @@
         "calibration_top_choice": [
           {
             "bucket": 4,
-            "n": 313,
+            "n": 321,
             "mean_confidence": 0.4545,
-            "hit_rate": 0.4856
+            "hit_rate": 0.4798
           },
           {
             "bucket": 5,
-            "n": 189,
-            "mean_confidence": 0.5419,
-            "hit_rate": 0.5979
+            "n": 192,
+            "mean_confidence": 0.5417,
+            "hit_rate": 0.599
           },
           {
             "bucket": 6,
