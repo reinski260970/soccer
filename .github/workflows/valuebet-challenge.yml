@@ -1,0 +1,42 @@
+name: valuebet-challenge
+# Push einer Outbox-Datei: senden. Manueller Start: nur prüfen, nichts senden.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'challenge/reports/telegram_outbox/*.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: valuebet-challenge
+  cancel-in-progress: false
+jobs:
+  challenge:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Bot und Kanal prüfen
+        run: python -m oddswatch.challenge check
+      - name: Tipps senden
+        if: github.event_name == 'push'
+        run: python -m oddswatch.challenge publish
+      - name: Sendebelege speichern
+        if: always() && github.event_name == 'push'
+        run: |
+          git config user.name "oddswatch-bot"
+          git config user.email "oddswatch-bot@users.noreply.github.com"
+          mkdir -p challenge/data/journal/telegram_outbox
+          git add challenge/data/journal/telegram_outbox
+          git diff --cached --quiet || git commit -m "Record challenge Telegram delivery"
+          git pull --rebase --autostash
+          git push
