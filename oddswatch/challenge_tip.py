@@ -3,7 +3,7 @@
 Aufruf: python -m oddswatch.challenge_tip tipp.json [--write]
 Ohne --write nur Vorschau. Die Nummer ist die höchste "Tipp #n" in Notes plus 1.
 tipp.json: event, league, league_text, kickoff (ISO mit Zeitzone), market, selection,
-selection_text, bookmaker, odds, fair, stake; optional sport, side, placed_at
+selection_text, bookmaker, odds, fair; optional stake (sonst 25 EUR), sport, side, placed_at
 """
 import csv
 import json
@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 from .export_sharpery import COLUMNS
 
 ROOT = Path("challenge")
+STAKE = 25  # fixer Einsatz je Tipp in EUR, festgelegt am 21.12.2026
 DAYS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
 
@@ -44,7 +45,7 @@ def build(t, rows, now=None):
     if any((r["Event"], r["Kickoff"], r["Selection"]) == (t["event"], utc, t["selection"]) for r in rows):
         raise ValueError("Tipp ist schon in der Liste")
     n = next_number(rows)
-    odds, fair, stake = float(t["odds"]), float(t["fair"]), float(t["stake"])
+    odds, fair, stake = float(t["odds"]), float(t["fair"]), float(t.get("stake", STAKE))
     ev = (odds / fair - 1) * 100
     if ev <= 0:
         raise ValueError("Kein Value")
