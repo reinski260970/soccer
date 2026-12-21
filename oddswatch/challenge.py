@@ -37,7 +37,10 @@ def find(title="Gewinne mit Sportwetten"):
     """Sucht den Kanal in TELEGRAM_CHAT_ID und in den letzten Bot-Updates (nur lesen)."""
     chats = []
     if os.environ.get("TELEGRAM_CHAT_ID"):
-        chats.append(api("getChat", chat_id=os.environ["TELEGRAM_CHAT_ID"]).get("result") or {})
+        cur = api("getChat", chat_id=os.environ["TELEGRAM_CHAT_ID"]).get("result") or {}
+        same = (cur.get("title") or "").strip().lower() == title.lower()
+        print(f"TELEGRAM_CHAT_ID: {cur.get('type')}, " + ("ist" if same else "ist nicht") + f" {title}")
+        chats.append(cur)
     for upd in api("getUpdates").get("result") or []:
         for value in upd.values():
             if isinstance(value, dict) and "chat" in value:
