@@ -1,7 +1,7 @@
 """Valuebet-Challenge: eigener Telegram-Kanal, getrennt vom übrigen Versand.
 
-Zielkanal steht in challenge/channel.txt (@name). Ohne Eintrag wird nichts gesendet,
-es gibt bewusst keinen Rückfall auf TELEGRAM_CHAT_ID.
+Zielkanal steht in challenge/channel.txt: @name oder das Wort TELEGRAM_CHAT_ID für das
+gleichnamige Secret. Ohne Eintrag wird nichts gesendet.
   python -m oddswatch.challenge check    prüft Bot und Rechte, sendet nichts
   python -m oddswatch.challenge publish  sendet challenge/reports/telegram_outbox/*.json
 """
@@ -20,7 +20,9 @@ ROOT = Path("challenge")
 
 
 def channel(root=ROOT):
-    return (root / "channel.txt").read_text(encoding="utf-8").strip()
+    value = (root / "channel.txt").read_text(encoding="utf-8").strip()
+    # "TELEGRAM_CHAT_ID" = Kanal aus dem gleichnamigen Secret verwenden
+    return os.environ.get(value, "") if value == "TELEGRAM_CHAT_ID" else value
 
 
 def api(method, **params):
@@ -67,6 +69,8 @@ def check():
     chat = api("getChat", chat_id=target)
     if not chat.get("ok"):
         raise SystemExit(f"Kanal {target}: {chat.get('description')}")
+    if chat["result"].get("type") != "channel":
+        raise SystemExit("Ziel ist kein Kanal")
     print(f"Kanal: {chat['result'].get('title')} ({chat['result'].get('type')})")
     member = api("getChatMember", chat_id=target, user_id=bot["id"])
     info = member.get("result") or {}
