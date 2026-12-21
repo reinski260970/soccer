@@ -26,6 +26,8 @@ jobs:
         with:
           python-version: '3.11'
       - name: Bot und Kanal prüfen
+        env:
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -m oddswatch.challenge check
       - name: Tipps senden
         if: github.event_name == 'push'

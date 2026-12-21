@@ -33,6 +33,23 @@ def api(method, **params):
         return json.loads(e.read().decode())
 
 
+def find(title="Gewinne mit Sportwetten"):
+    """Sucht den Kanal in TELEGRAM_CHAT_ID und in den letzten Bot-Updates (nur lesen)."""
+    chats = []
+    if os.environ.get("TELEGRAM_CHAT_ID"):
+        chats.append(api("getChat", chat_id=os.environ["TELEGRAM_CHAT_ID"]).get("result") or {})
+    for upd in api("getUpdates").get("result") or []:
+        for value in upd.values():
+            if isinstance(value, dict) and "chat" in value:
+                chats.append(value["chat"])
+    hits = {(c.get("type"), c.get("username")) for c in chats
+            if (c.get("title") or "").strip().lower() == title.lower()}
+    for kind, name in hits:
+        print(f"Gefunden: {title} ({kind}), " + (f"@{name}" if name else "kein öffentlicher Name"))
+    if not hits:
+        print(f"{title}: nicht gefunden")
+
+
 def check():
     me = api("getMe")
     if not me.get("ok"):
@@ -42,6 +59,7 @@ def check():
     target = channel()
     if not target:
         print("Kanal: noch nicht eingetragen")
+        find()
         return
     chat = api("getChat", chat_id=target)
     if not chat.get("ok"):
