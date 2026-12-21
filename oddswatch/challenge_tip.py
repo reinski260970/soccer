@@ -68,7 +68,7 @@ def build(t, rows, now=None):
                 "Bookmaker": t["bookmaker"], "Bet Odds": odds, "EV %": round(ev, 2), "Stake": stake,
                 "Result": "pending", "Live": "no", "Side": t.get("side", ""),
                 "Notes": f"Tipp #{n}; Referenzquote No-Vig bei Erfassung {fair}",
-                "Tags": "new;valuebet-challenge"})
+                "Tags": "YOUTOUBE Challenge 3.0;valuebet-challenge"})
     return n, text, row, ko.isoformat()
 
 
