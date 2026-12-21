@@ -7,7 +7,7 @@ from oddswatch.challenge_tip import build, load, write
 
 NOW = datetime(2026, 12, 21, 20, tzinfo=timezone.utc)
 TIP = {"event": "A vs B", "league": "L", "league_text": "Liga", "kickoff": "2027-01-02T15:30:00+01:00",
-       "market": "Over / Under · Goals", "selection": "Over 2.5", "selection_text": "Über 2,5 Tore",
+       "market": "Totals", "selection": "Over 2.5", "selection_text": "Über 2,5 Tore",
        "bookmaker": "Bet365", "odds": 2, "fair": 1.868}
 
 

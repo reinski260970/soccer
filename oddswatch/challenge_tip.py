@@ -3,6 +3,7 @@
 Aufruf: python -m oddswatch.challenge_tip tipp.json [--write]
 Ohne --write nur Vorschau. Die Nummer ist die höchste "Tipp #n" in Notes plus 1.
 tipp.json: event, league, league_text, kickoff (ISO mit Zeitzone), market, selection,
+market wie in Sharpery (Totals, Moneyline, 1X2), sonst wird die Wette als Moneyline importiert;
 selection_text, bookmaker, odds, fair; optional stake (sonst 25 EUR), sport, side, placed_at
 """
 import csv
