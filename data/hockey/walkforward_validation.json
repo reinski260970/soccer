@@ -647,7 +647,7 @@
       }
     }
   },
-  "evaluated_at_date": "2026-12-23",
+  "evaluated_at_date": "2026-12-24",
   "market_logloss": null,
   "market_clv": null,
   "release_reason": "No paired contemporaneous bookmaker close and no untouched forward CLV cohort"
