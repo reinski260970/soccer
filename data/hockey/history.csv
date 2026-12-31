@@ -4407,6 +4407,13 @@ icehl,2026/27,2026-12-28,Graz,Ljubljana,4,2,,icehl-api
 icehl,2026/27,2026-12-28,Innsbruck,Feldkirch,5,2,,icehl-api
 icehl,2026/27,2026-12-28,Milano HC,Pustertal,2,2,SO,icehl-api
 icehl,2026/27,2026-12-28,Villach,Vienne,0,6,,icehl-api
+icehl,2026/27,2026-12-30,Feldkirch,Pustertal,5,2,,icehl-api
+icehl,2026/27,2026-12-30,Ferencváros,Graz,1,2,,icehl-api
+icehl,2026/27,2026-12-30,Linz,Villach,2,2,OT,icehl-api
+icehl,2026/27,2026-12-30,Ljubljana,Fehérvár,2,5,,icehl-api
+icehl,2026/27,2026-12-30,Milano HC,Bolzano,2,4,,icehl-api
+icehl,2026/27,2026-12-30,Salzbourg,Innsbruck,8,0,,icehl-api
+icehl,2026/27,2026-12-30,Vienne,Klagenfurt,2,2,OT,icehl-api
 liiga,2022/23,2022-09-13,Sport Vaasa,JYP Jyväskylä,3,1,,hockeyarchives
 liiga,2022/23,2022-09-13,Tappara Tampere,TPS Turku,3,1,,hockeyarchives
 liiga,2022/23,2022-09-14,HIFK Helsinki,HPK Hämeenlinna,4,1,,hockeyarchives
@@ -6648,6 +6655,11 @@ liiga,2026/27,2026-12-29,HPK,TPS,3,5,,liiga-api
 liiga,2026/27,2026-12-29,Jokerit,K-Espoo,4,1,,liiga-api
 liiga,2026/27,2026-12-29,Pelicans,KalPa,5,2,,liiga-api
 liiga,2026/27,2026-12-29,Ässät,Jukurit,4,4,SO,liiga-api
+liiga,2026/27,2026-12-30,JYP,Sport,5,2,,liiga-api
+liiga,2026/27,2026-12-30,KooKoo,Jokerit,2,2,SO,liiga-api
+liiga,2026/27,2026-12-30,Kärpät,Tappara,4,4,OT,liiga-api
+liiga,2026/27,2026-12-30,SaiPa,Lukko,2,2,SO,liiga-api
+liiga,2026/27,2026-12-30,TPS,HPK,1,4,,liiga-api
 nhl,2022/23,2022-10-07,NSH,SJS,4,1,,nhl-api
 nhl,2022/23,2022-10-08,SJS,NSH,2,3,,nhl-api
 nhl,2022/23,2022-10-11,LAK,VGK,3,4,,nhl-api
@@ -12532,3 +12544,8 @@ nhl,2026/27,2026-12-29,PIT,CAR,4,7,,nhl-api
 nhl,2026/27,2026-12-29,SEA,PHI,3,1,,nhl-api
 nhl,2026/27,2026-12-29,TBL,NSH,4,4,,nhl-api
 nhl,2026/27,2026-12-29,UTA,NJD,5,2,,nhl-api
+nhl,2026/27,2026-12-30,BOS,EDM,1,4,,nhl-api
+nhl,2026/27,2026-12-30,FLA,BUF,3,3,,nhl-api
+nhl,2026/27,2026-12-30,LAK,TOR,3,2,,nhl-api
+nhl,2026/27,2026-12-30,NYI,WSH,2,4,,nhl-api
+nhl,2026/27,2026-12-30,VAN,SEA,3,1,,nhl-api
